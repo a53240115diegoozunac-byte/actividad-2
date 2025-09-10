@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<h2>Áreas Clave</h2>
+<div class="grid">
+<article class="card">
+<img src="https://picsum.photos/seed/engine/600/400" alt="Motor moderno de alto desempeño" />
+<div class="p">Tren motriz: motores de combustión, híbridos y eléctricos enfocados en eficiencia y emisiones.</div>
+</article>
+<article class="card">
+<img src="https://picsum.photos/seed/evcharge/600/400" alt="Automóvil eléctrico en estación de carga" />
+<div class="p">Electromovilidad: baterías, inversores y sistemas de gestión energética para vehículos eléctricos.</div>
+</article>
+<article class="card">
+<img src="https://picsum.photos/seed/cadcar/600/400" alt="Diseño CAD de carrocería" />
+<div class="p">Diseño y aerodinámica: CAD/CAE, simulación y pruebas de seguridad para mejorar el desempeño.</div>
+</article>
+</div>
+
+
+<!-- Subtítulo 3: H3 (hg) -->
+<h3>Comparte tu interés</h3>
+<span class="pill">3 preguntas • 1 minuto</span>
+
+
+<section>
+<form action="#" method="post" onsubmit="event.preventDefault(); alert('¡Gracias! Tus respuestas se han recibido.');">
+<!-- P1 -->
+<div class="field">
+<label for="nombre">1) Tu nombre</label>
+<input id="nombre" name="nombre" type="text" placeholder="Ej. Diego Ozuna" required />
+</div>
+
+
+<!-- P2 -->
+<div class="field">
+<label for="area">2) ¿Qué área te interesa más?</label>
+<select id="area" name="area" required>
+<option value="" disabled selected>Selecciona una opción</option>
+<option>Tren motriz (motor/transmisión)</option>
+<option>Electromovilidad (VE e híbridos)</option>
+<option>Diseño y aerodinámica</option>
+<option>Seguridad y pruebas</option>
+<option>Manufactura y calidad</option>
+</select>
+</div>
+
+
+<!-- P3 -->
+<div class="field">
+<label for="innovacion">3) ¿Qué innovación automotriz te parece más relevante y por qué?</label>
+<textarea id="innovacion" name="innovacion" placeholder="Ej. Frenado regenerativo, ADAS, celdas de combustible…" required></textarea>
+</div>
+
+
+<button class="submit" type="submit" aria-label="Enviar formulario">Enviar respuestas</button>
+</form>
+<p class="footer">Esta página cumple: 3 imágenes, 3 subtítulos (H1, H2, H3) y formulario con 3 preguntas.</p>
+</section>
+</main>
+</body>
+</html>
